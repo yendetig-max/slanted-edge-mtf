@@ -1,6 +1,6 @@
 # Slanted-edge sharpness tester (MTF) for a phone camera
 
-[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/yendetig-max/slanted-edge-mtf/blob/main/slanted_edge_mtf.ipynb)
+[![Open in Colab](https://colab.research.google.com/drive/1XRHIGgb-J1T0XGdnpD8tMHrCv40BdIje?usp=sharing)
 
 I measure how sharp my phone camera is using a homemade target and Python. The method is the slanted-edge approach behind the ISO 12233 test standard. I also show how focus and zoom change the result.
 
